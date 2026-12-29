@@ -62,13 +62,12 @@ function themeLabel() {
   $('#theme').title = label;
   $('#theme').setAttribute('aria-label', label);
 }
-function privacyHref() {
+function updatePrivacyLinks(root=document) {
   const params = new URLSearchParams({lang});
   if (new URLSearchParams(location.search).has('theme')) params.set('theme', document.documentElement.dataset.theme);
-  return 'privacy.html?' + params;
-}
-function updatePrivacyLinks() {
-  for (const link of $$('a[data-t="privacyPolicy"]')) link.href = privacyHref();
+  for (const link of root.querySelectorAll('a[data-t="appPrivacy"], a[data-t="sitePrivacy"]')) {
+    link.search = params.toString();
+  }
 }
 $('#theme').onclick = siteTheme.toggle;
 new MutationObserver(()=>{

@@ -193,6 +193,7 @@ details[open] summary::after{content:"−"}
 details p,details ul,details button{font-size:1rem;line-height:1.65;color:var(--txt);margin-bottom:20px}
 footer .wrap{justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:.925rem;padding-block:17px;color:var(--txt)}
 footer .brand{font-size:1.38rem}
+footer .privacy-links{display:grid;justify-items:start;gap:8px}
 footer .platform{color:var(--gold)}
 dialog{margin:auto;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:15px;color:var(--heading);width:min(620px,93vw);max-height:91dvh;overscroll-behavior:contain}
 dialog::backdrop{background:#010815da;backdrop-filter:blur(7px)}
