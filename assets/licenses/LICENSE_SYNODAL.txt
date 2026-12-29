@@ -1,0 +1,25 @@
+Russian Synodal Translation / Синодальный перевод
+Protestant edition, 66 books. Electronic text prepared by Only Bible (RST).
+Протестантская редакция, 66 книг. Электронный текст подготовил проект Only Bible (RST).
+
+https://only.bible/ru/bible/rst/
+https://only.bible/ru/copyrights/
+https://only.bible/ru/downloads/rst/
+https://github.com/onlydotbible/rst/tree/00ae4ffbd7a4ac1fb70ebb941109439316e4f5c9/usfm/rst66
+Source ZIP SHA-256 a8b3cf1a673ccc299d6578a27035c0cbfd5b65f583273d4030c63b61802d7e24
+Reviewed 2026-12-14.
+
+Only Bible identifies the text of the Russian Synodal Translation as public
+domain and permits use of public domain texts without prior approval.
+Numbers in Bible stores the text offline and displays the italicized additions
+from the RST edition. The numerical index, highlighting and explanations
+belong to this project. Publisher footnotes, comparison materials and software
+from the upstream repository are excluded. This notice refers only to the
+text used here and does not license the entire upstream repository.
+
+По сведениям Only Bible, текст перевода находится в общественном достоянии.
+Правила проекта допускают использование таких текстов без согласования.
+«Числа в Библии» хранит текст в локальной базе и передаёт курсив добавленных
+слов по RST. Числовой указатель, выделения и пояснения подготовлены для
+этой программы. Сноски издателя, материалы сверки и код поставщика исключены.
+Сведения о статусе текста не распространяются на весь репозиторий поставщика.

@@ -1,0 +1,31 @@
+LUTHERBIBEL 1912 (DEUTSCH) — LICENSING AND SOURCE INFORMATION
+==============================================================
+
+Text / Edition : Lutherbibel 1912 (The Holy Bible in German, Luther 1912)
+Translator     : Martin Luther (1912 revised edition)
+Language       : Deutsch (German, Standard — ISO 639-1: de, ISO 639-3: deu)
+Source Corpus  : eBible.org — id=deu1912 (USFM with Strong's markup)
+Catalog URL    : https://ebible.org/details.php?id=deu1912
+Archive URL    : https://ebible.org/Scriptures/deu1912_usfm.zip
+Archive Size   : 2 499 701 bytes
+Archive SHA-256: 76fb83f108dd9029e2ec63c582b5a7e2acc46736d7b1659f802dff27f5563af7
+Source Revision: eBible source files 2025-12-29; Haiola build 2026-10-30
+
+Copyright / Distribution Status (per copr.htm in deu1912_usfm.zip)
+------------------------------------------------------------------
+- Lutherbibel 1912 Bible text: Public Domain.
+- No copyright restrictions apply to reproducing the Luther 1912 Bible text
+  used in this application.
+
+Scope & Third-Party Distinctions
+--------------------------------
+1. The Public Domain status applies specifically to the imported Lutherbibel
+   1912 Bible text bundled into the local SQLite corpus (`de-luther-1912`).
+2. Original Hebrew / Aramaic OT & Greek RP2018 NT corpora, the Russian Synodal
+   text, the English KJV 1769 text (which carries UK Crown/Letters Patent
+   restrictions described in LICENSE_KJV1769_INFO.txt), embedded fonts
+   (Noto Serif Hebrew, Gentium, Inter under SIL OFL 1.1), and
+   this application's own code (Apache License 2.0) remain governed by their
+   respective license files in this directory.
+3. No online network requests are performed at runtime; the verified archive
+   was imported strictly during offline build preparation.

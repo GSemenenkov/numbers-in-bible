@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081323">
+  <title>Числа в Библии</title>
+  <meta name="description" content="Числа в Библии. Бесплатная программа для Windows с указателем чисел, иллюстрированным Атласом и Хронологией.">
+  <link rel="icon" href="assets/logo.svg">
+  <link id="panorama" rel="preload" as="image">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="languages.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="screens.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="contact.js"></script>
+</head>
+<body id="top">
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.6v2.2M12 20.2v2.2M1.6 12h2.2M20.2 12h2.2M4.65 4.65l1.55 1.55M17.8 17.8l1.55 1.55M4.65 19.35l1.55-1.55M17.8 6.2l1.55-1.55"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14.2A9.25 9.25 0 0 1 9.8 3.1 9.2 9.2 0 1 0 20.9 14.2Z"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M11 11h1v5m-1.5 0h3M12 7.5v.1"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path d="m21 3-6.5 18-4-7.5L3 9.5 21 3Zm0 0L10.5 13.5"/></symbol>
+    <symbol id="close" viewBox="0 0 13 13"><path d="M3 3 10 10M10 3 3 10"/></symbol>
+    <symbol id="prevShot" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="nextShot" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+    <symbol id="win-icon" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zM13 1h10v10H13zM1 13h10v10H1zM13 13h10v10H13z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m6 4 14 8-14 8Z"/></symbol>
+    <symbol id="map" viewBox="0 0 24 24"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17m8-14v17"/></symbol>
+    <symbol id="book" viewBox="0 0 32 32"><path d="M16 9Q12 5 2 6v19q8-1 14 3 6-4 14-3V6Q20 5 16 9v19M6 11l6 1m-6 4 6 1m8-5 6-1m-6 6 6-1"/></symbol>
+    <symbol id="hash" viewBox="0 0 32 32"><path d="M13 3 8 29M24 3l-5 26M4 11h25M2 21h25"/></symbol>
+    <symbol id="atlasIcon" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="m10 22 4-8 8-4-4 8ZM16 1v5m0 20v5M1 16h5m20 0h5"/></symbol>
+    <symbol id="languages" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M4 11q12 3 24 0M4 21q12-3 24 0"/></symbol>
+    <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M12 18v3M7 21h10"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.15c-3.25.7-3.93-1.37-3.93-1.37-.53-1.36-1.3-1.71-1.3-1.71-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.77 0-1.27.46-2.32 1.2-3.13-.12-.29-.52-1.48.12-3.09 0 0 .98-.3 3.2 1.19a11.1 11.1 0 0 1 5.84 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.61.24 2.8.12 3.09.75.81 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.34 5.75.42.36.79 1.08.79 2.17v3.17c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="#top" class="brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span data-brand></span></a>
+      <nav id="navigation">
+        <a href="#numbers" data-t="numbers"></a>
+        <a href="#atlas" data-t="atlas"></a>
+        <a href="#patterns" data-t="patternsNav"></a>
+        <a href="#timeline" data-t="time"></a>
+        <a href="#faq" data-t="questions"></a>
+        <a href="#about" data-t="about"></a>
+      </nav>
+      <div class="tools">
+        <button id="theme" type="button"><svg aria-hidden="true"><use href="#sun"/></svg></button>
+        <div class="picker">
+          <button id="language" aria-controls="langs" aria-expanded="false"><svg><use href="#globe"/></svg><span>RU</span><svg class="chevron"><use href="#down"/></svg></button>
+          <div id="langs" hidden></div>
+        </div>
+        <a class="profile" href="https://github.com/GSemenenkov/" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+        <button id="hamburger" aria-expanded="false" aria-controls="navigation"><svg><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="vista" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="lead">
+          <a class="eyebrow platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="intro"></span></a>
+          <h1 data-brand>Числа в Библии</h1>
+          <p data-t="summary"></p>
+          <div class="actions">
+            <div class="film-control">
+              <button class="btn primary" data-video="0" aria-describedby="film-language"><svg><use href="#play"/></svg><span data-t="watch"></span><small>0:40</small></button>
+              <button id="chapter-picker" aria-expanded="false" aria-controls="chapters"><svg><use href="#down"/></svg></button>
+              <div id="chapters" role="group" hidden></div>
+            </div>
+            <a class="btn outline" href="#atlas"><svg><use href="#map"/></svg><span data-t="explore"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="stats"><div class="wrap">
+      <a href="#numbers"><svg><use href="#book"/></svg><span><b>66</b><span data-t="books"></span></span></a>
+      <a href="#numbers"><svg><use href="#hash"/></svg><span><b>352</b><span data-t="values"></span></span></a>
+      <a href="#atlas"><svg><use href="#atlasIcon"/></svg><span><b>14</b><span data-t="scenes"></span></span></a>
+      <a href="#editions"><svg><use href="#languages"/></svg><span><b>5</b><span data-t="langs"></span></span></a>
+    </div></div>
+    <section id="numbers" class="showcase" aria-labelledby="numbers-title"></section>
+
+    <section class="block shade" id="atlas">
+      <div class="wrap">
+        <div class="center"><div class="eyebrow" data-t="atlas"></div><h2 data-t="atlasTitle"></h2><p data-t="atlasIntro"></p></div>
+        <div id="stories"></div>
+        <button class="btn outline expand" aria-controls="stories" aria-expanded="false"><span data-t="all"></span><svg><use href="#down"/></svg></button>
+      </div>
+    </section>
+    <section id="patterns" class="showcase" aria-labelledby="patterns-title"></section>
+    <section id="timeline" class="showcase shade" aria-labelledby="timeline-title"></section>
+    <section id="faq" class="block wrap">
+      <h2 data-t="faqTitle"></h2>
+      <div class="faq">
+        <details><summary data-t="method"></summary><p data-t="methodology"></p></details>
+        <details id="editions"><summary data-t="texts"></summary><p data-t="sources"></p><ul id="translations"></ul><button class="link" data-licenses data-t="licenses"></button></details>
+        <details><summary data-t="offline"></summary><p data-t="privacy"></p></details>
+        <details id="windows"><summary data-t="download"></summary><p data-t="release"></p></details>
+      </div>
+    </section>
+    <section id="about" class="shade"><div class="wrap">
+      <div><div class="eyebrow" data-t="author"></div><h2 data-t="name"></h2></div>
+      <div><p data-t="contact"></p>
+        <div class="contacts">
+          <button class="btn primary" id="write-author" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#mail"/></svg><span data-t="writeAuthor"></span></button>
+          <div class="profiles"><a href="https://github.com/GSemenenkov/"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a><a href="https://x.com/dev_73s">X (Twitter)</a></div>
+        </div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/logo.svg" width="34" height="34" alt=""><span data-brand></span></a>
+    <a class="platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="status"></span></a>
+    <button class="link" data-licenses data-t="licenses"></button><a href="#top" data-t="head"></a>
+  </div></footer>
+  <template id="contact-template">
+    <form id="contact-form" method="dialog" novalidate>
+      <input type="hidden" name="_language">
+      <input type="text" name="_gotcha" autocomplete="off" tabindex="-1" aria-hidden="true" hidden>
+      <div class="sender">
+        <div>
+          <label for="contact-name"><span data-t="senderName"></span> <small data-t="optional"></small></label>
+          <input id="contact-name" name="name" autocomplete="name" maxlength="120">
+        </div>
+        <div>
+          <label for="contact-email" data-t="replyEmail"></label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-error">
+          <span class="field-error" id="email-error"></span>
+        </div>
+      </div>
+      <div>
+        <label for="contact-subject" data-t="mailSubject"></label>
+        <div class="topic">
+          <select id="contact-subject" name="subject" required>
+            <option data-t="askQuestion"></option>
+            <option data-t="makeSuggestion"></option>
+            <option data-t="reportBug"></option>
+          </select>
+          <svg aria-hidden="true"><use href="#down"/></svg>
+        </div>
+      </div>
+      <div>
+        <label for="contact-message" data-t="mailMessage"></label>
+        <textarea id="contact-message" name="message" required rows="5" aria-describedby="message-error"></textarea>
+        <span class="field-error" id="message-error"></span>
+      </div>
+      <div>
+        <div id="contact-verification"></div>
+        <div class="contact-actions">
+          <p id="contact-note" role="status"></p>
+          <button type="submit" class="btn primary" aria-describedby="contact-note"><svg aria-hidden="true"><use href="#send"/></svg><span></span></button>
+        </div>
+      </div>
+    </form>
+  </template>
+  <template id="contact-success">
+    <div class="mail-success">
+      <svg aria-hidden="true" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="29"/>
+        <path d="M18 32l9 9 19-20" pathLength="1"/>
+      </svg>
+      <h2 data-t="mailSent" tabindex="-1" aria-describedby="contact-thanks"></h2>
+      <p id="contact-thanks" data-t="mailThanks"></p>
+      <button type="button" class="btn primary" data-t="close"></button>
+    </div>
+  </template>
+  <dialog id="popup" aria-labelledby="popupTitle"><div class="popBar"><span id="popupTitle"></span><button id="dismiss" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div><div id="pane"></div></dialog>
+</body>
+</html>

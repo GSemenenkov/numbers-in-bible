@@ -1,0 +1,39 @@
+Louis Segond 1910 — French Bible Source & Public Domain Attribution
+====================================================================
+
+Translation ID : fr-lsg-1910
+Title (FR)     : Bible Louis Segond 1910
+Title (EN)     : The Holy Bible in French, Louis Segond version of 1910
+Title (DE)     : Louis Segond 1910 (Französisch)
+Title (RU)     : Библия Луи Сегона 1910 (Louis Segond 1910)
+Language       : French (fr / fra)
+Translator     : Louis Segond (1910 edition; Public Domain)
+Contributor    : Public Domain
+
+Upstream Source
+---------------
+Source ID      : fraLSG
+Details URL    : https://ebible.org/details.php?id=fraLSG
+USFM Archive   : https://ebible.org/Scriptures/fraLSG_usfm.zip
+Archive Size   : 3,474,538 bytes
+Archive SHA-256: 64c4fe2a84d92f958deb0d1add4247d126a21c8a51e5b3058338f661a42d4900
+Haiola Build   : 2026-10-30 (from source files dated 2026-10-30, eBible.org)
+Retrieved Date : 2026-11-18 (offline bundled during Stage 3 build)
+
+Copyright & License Statement (verbatim from copr.htm in archive)
+-----------------------------------------------------------------
+Public Domain
+
+"The first edition of the Bible Segond was published in 1910"
+"Cette Bible est dans le domaine public. Il n'est pas protégé par copyright."
+"This Bible is in the Public Domain. It is not copyrighted."
+
+Distribution Note
+-----------------
+- This application bundles ONLY the 1910 Public Domain Louis Segond text from
+  eBible.org (fraLSG), preserving original orthography, apostrophes, and punctuation.
+- It does NOT bundle Segond 21 (2007), Nouvelle Édition de Genève (NEG 1979), or
+  any copyrighted modern French revision.
+- Morphological / Strong's markup and editorial notes were used strictly at
+  build time for verse alignment and numeral highlighting and are not altered or
+  redistributed as third-party lexical databases.

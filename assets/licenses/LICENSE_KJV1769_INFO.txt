@@ -1,0 +1,18 @@
+King James Version (Authorised Version) — 1769 Standardized Text
+Source package: eBible.org eng-kjv2006 (eng-kjv2006_usfm.zip)
+Source URL: https://ebible.org/details.php?id=eng-kjv2006
+Archive SHA-256: b6faa67117ccaba49df9e7df224a553f11758ae7c5d58f0f7979e2b73ac4480b
+Archive last updated (eBible copr.htm): 2026-11-15
+
+Legal & Copyright Status:
+1. Outside the United Kingdom: The 1769 Authorized (King James) Version of the
+   Holy Bible is in the Public Domain.
+2. Within the United Kingdom: Rights in the Authorized (King James) Version are
+   vested in the Crown via Royal Letters Patent and administered by Cambridge
+   University Press (The King's Printer). Limited extracts (up to 500 verses
+   for non-commercial educational/liturgical use not forming a complete book or
+   25% or more of the publication) do not normally require formal permission;
+   full-text commercial or software distribution within the UK requires written
+   permission from Cambridge University Press (permissions@cambridge.org).
+3. Digital metadata / Strong's markup and packaging in eng-kjv2006 follow the
+   eBible.org distribution notice preserved in sources/ebible/eng-kjv2006_usfm/copr.htm.

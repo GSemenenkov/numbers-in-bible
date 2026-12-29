@@ -1,0 +1,32 @@
+Open Word Bible — Ukrainian Literal (owb-uk-l)
+===============================================
+
+Title: Open Word Bible — Український (Буквальний) / Ukrainian Literal
+Translation ID in app: uk-owb-literal
+Edition code: owb-uk-l
+Source URL: https://openwordbible.org/uk/download/
+Archive URL: https://openwordbible.org/downloads/owb-uk-l-json.zip
+Archive filename: sources/openwordbible/owb-uk-l-json.zip
+Archive size: 1,653,146 bytes
+Archive SHA-256: e9c1a1fe7f6e035c5d138f67f10a93f5291019271b6f60ccff58aeaf0f8e5ab4
+Archive HTTP Last-Modified: Wed, 18 Nov 2026 07:37:59 UTC
+Upstream manifest commit: c905c7ed67c8d0daa2dbf78473d9ca403b0feb42
+Upstream manifest generated_at: 2026-11-17T22:50:56-07:00
+Numbering / underlying texts: English Bible (KJV) verse numbering (Psalm titles in chapter title -> verse 0); OT translated from Masoretic Text (WLC/OSHB), NT translated from SBLGNT (omits LUK 23:17 and JOH 5:4 from main text).
+
+License of imported Ukrainian text (owb-uk-l.json):
+  CC0 1.0 Universal (Public Domain Dedication)
+  Included inside sources/openwordbible/owb-uk-l-json.zip (file: LICENSE and README.txt).
+
+Quality / Draft Status Notice:
+  Per upstream manifest.json (`status: {"ai_draft": 30637}` out of 31,155 verse entries),
+  the Open Word Bible Ukrainian Literal edition is an AI-assisted draft / literal translation
+  being iteratively reviewed by the Open Word Bible community. This draft/AI status is
+  disclosed transparently in the application's About dialog.
+
+Third-Party Underlying Sources Attribution Distinction:
+  Open Word Bible releases its Ukrainian translation text and files under CC0 1.0 Universal.
+  Underlying lexical/grammatical datasets referenced upstream by OWB authors (such as SBLGNT,
+  MACULA Greek/Hebrew, and OSHB/morphhb, licensed under CC BY 4.0, and WLC in the Public Domain)
+  are NOT redistributed as third-party morphology payloads in this application — only the CC0 1.0
+  Ukrainian translation text from `owb-uk-l.json` is imported into `bible_numbers.db`.
