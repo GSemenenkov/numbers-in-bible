@@ -225,6 +225,7 @@ html:has(dialog[open]){overflow:hidden}
 .contact-actions{display:flex;align-items:center;gap:14px 24px;justify-content:space-between}
 #contact-note{font-size:.875rem;color:var(--muted);line-height:1.5;text-wrap:pretty}
 #contact-note.mail-error{color:var(--error)}
+.contact-actions a.link{display:inline-block;font-size:.875rem;margin-top:5px;text-decoration:underline;text-underline-offset:3px;color:var(--gold)}
 .contact-actions button{flex:none}
 .contact-actions button:disabled{cursor:wait;opacity:.83}
 .contact-actions button:disabled svg{display:none}

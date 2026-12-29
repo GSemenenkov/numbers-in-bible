@@ -14,8 +14,11 @@ const siteTheme = (() => {
     const root = document.documentElement;
     root.dataset.theme = mode;
     document.querySelector('meta[name=theme-color]').content = mode === 'light' ? '#fffaf0' : '#06101e';
-    document.getElementById('panorama').href = photo;
-    root.style.setProperty('--panorama', 'url(' + photo + ')');
+    const panorama = document.getElementById('panorama');
+    if (panorama) {
+      panorama.href = photo;
+      root.style.setProperty('--panorama', 'url(' + photo + ')');
+    }
   }
   apply();
   system.addEventListener('change', () => {

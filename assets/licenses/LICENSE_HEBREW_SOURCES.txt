@@ -1,0 +1,33 @@
+Numbers in Bible — sources of the Hebrew text and numerical index
+
+Numerical index and marked-up passages
+Copyright 2019 Elad Finish
+https://github.com/elfifo4/numbers-in-bible
+Revision aa33e878139da1800e097db2ea2a8cfd34fd02e1
+Apache License 2.0 (see LICENSE_APACHE2.txt).
+
+Numbers in Bible adapts the index. The project normalizes verse references,
+corrects selected readings and number assignments, adds missing entries,
+marks fractions separately, and links the results to translations. These
+editorial changes were made by the Numbers in Bible project.
+
+Additional texts for comparison and indexing
+https://github.com/midvash/bible-data
+Revision 9586bd8228a747962df1ee8692730422fb7eb2ec
+
+Westminster Leningrad Codex (WLC), Westminster Hebrew Institute,
+J. Alan Groves Center for Advanced Biblical Research.
+https://tanach.us/Pages/Tanach.xml#License
+The WLC terms recorded by the data provider permit copying, distribution
+and modification. We use WLC for Joshua 21:37 and for indexing fractions.
+
+Aleppo Codex. The data provider identifies the ancient text as public
+domain. For Ecclesiastes, Song of Songs and Malachi the project consulted
+the Aleppo dataset, preferring the vocalized readings of the index where
+available. The provenance of this particular digital transcription was
+not recorded by the data provider.
+
+The licenses of the data and of the software that processes them are
+separate. For the metadata of the two editions see:
+https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/he/wlc/metadata.json
+https://github.com/midvash/bible-data/blob/9586bd8228a747962df1ee8692730422fb7eb2ec/versions/he/aleppo/metadata.json

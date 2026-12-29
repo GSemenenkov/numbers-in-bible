@@ -62,9 +62,18 @@ function themeLabel() {
   $('#theme').title = label;
   $('#theme').setAttribute('aria-label', label);
 }
+function privacyHref() {
+  const params = new URLSearchParams({lang});
+  if (new URLSearchParams(location.search).has('theme')) params.set('theme', document.documentElement.dataset.theme);
+  return 'privacy.html?' + params;
+}
+function updatePrivacyLinks() {
+  for (const link of $$('a[data-t="privacyPolicy"]')) link.href = privacyHref();
+}
 $('#theme').onclick = siteTheme.toggle;
 new MutationObserver(()=>{
   themeLabel();
+  updatePrivacyLinks();
   for(const image of $$('.shot-image')) image.dispatchEvent(new Event('themechange'));
 }).observe(document.documentElement, {attributeFilter:['data-theme']});
 
@@ -207,7 +216,15 @@ function movie(start) {
 }
 function credits() {
   modal(tr('licenses'),'credits');
-  const files = {SYNODAL:editions().ru,KJV1769_INFO:editions().en,LUTHER1912_INFO:editions().de,LSG1910_INFO:editions().fr,OWB_UK_INFO:editions().uk,APACHE2:'midvash/biblical-numbers · Apache 2.0',RP2018_CC0:'Robinson–Pierpont 2018 · CC0',THEONIZE:'Theonize Timeline · MIT',GENTIUM_OFL:'Gentium · SIL OFL',NOTO_SERIF_HEBREW_OFL:'Noto Serif Hebrew · SIL OFL',INTER:'Inter · SIL OFL'};
+  const files = {
+    SYNODAL:editions().ru, KJV1769_INFO:editions().en, LUTHER1912_INFO:editions().de,
+    LSG1910_INFO:editions().fr, OWB_UK_INFO:editions().uk,
+    APACHE2:'elfifo4/numbers-in-bible · Elad Finish · Apache 2.0',
+    HEBREW_SOURCES:'Westminster Leningrad Codex · Aleppo Codex',
+    RP2018_CC0:'Robinson–Pierpont 2018 · CC0', THEONIZE:'Theonize Timeline · MIT',
+    GENTIUM_OFL:'Gentium · SIL OFL', NOTO_SERIF_HEBREW_OFL:'Noto Serif Hebrew · SIL OFL',
+    INTER:'Inter · SIL OFL', LUCIDE:'Lucide · ISC / MIT', PHOSPHOR:'Phosphor Icons · MIT',
+  };
   const links=Object.entries(files).map(([file,label]) =>
     element('a',{target:'_blank',rel:'noopener',href:'assets/licenses/'+(file==='INTER'?'OFL-Inter':'LICENSE_'+file)+'.txt'},label));
   pane.append(element('div',{class:'licenses'},...links));
@@ -415,6 +432,7 @@ function renderShowcase(id) {
 function translate() {
   document.documentElement.lang=lang;
   themeLabel();
+  updatePrivacyLinks();
   document.title=current().name;
   $('meta[name=description]').content=tr('summary');
   $$('[data-brand]').forEach(el=>{el.textContent=current().name;});

@@ -77,6 +77,7 @@ function showContactSuccess() {
 $('#write-author').onclick=()=>{
   modal(tr('writeAuthor'),'contact-dialog');
   const form=contactContent('#contact-template');
+  form.querySelector('a[data-t="privacyPolicy"]').href=privacyHref();
   const fields=form.elements;
   fields._language.value=lang;
   for (const option of fields.subject.options) option.value=current().name+' · '+option.textContent;
@@ -174,3 +175,9 @@ $('#write-author').onclick=()=>{
   pane.append(form);
   if (matchMedia('(pointer:fine)').matches) fields.namedItem('name').focus({preventScroll:true});
 };
+
+// A direct request from the policy opens the form without loading Turnstile.
+if (location.hash === '#write-author') {
+  $('#write-author').focus({preventScroll:true});
+  $('#write-author').click();
+}
