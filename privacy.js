@@ -1,6 +1,5 @@
 'use strict';
 // Both policies work offline and load neither analytics nor the contact form.
-const picker = document.querySelector('select');
 const themeButton = document.querySelector('#theme');
 const codes = Object.keys(locales);
 const url = new URL(location.href);
@@ -12,11 +11,6 @@ if (!codes.includes(lang)) {
   }
 }
 const tr = key => words[key].split('|')[codes.indexOf(lang)];
-for (const code of codes) {
-  const option = new Option(locales[code], code);
-  option.lang = code;
-  picker.add(option);
-}
 function updateTheme() {
   const label = tr(document.documentElement.dataset.theme === 'light' ? 'useDark' : 'useLight');
   themeButton.setAttribute('aria-label', label);
@@ -38,20 +32,13 @@ function displayPolicy() {
   brand.href = 'index.html?lang=' + lang;
   brand.querySelector('span').textContent = content[lang].name;
   document.title = document.getElementById(lang).querySelector('h1').textContent + ' · ' + content[lang].name;
-  picker.value = lang;
-  picker.setAttribute('aria-label', tr('lang'));
   for (const article of document.querySelectorAll('article')) article.hidden = article.lang !== lang;
   updateTheme();
 }
-picker.onchange = () => {
-  lang = picker.value;
-  try { localStorage.setItem('numbers-site-locale', lang); } catch {}
-  const next = new URL(location.href);
-  next.hash = '';
-  next.searchParams.set('lang',lang);
-  try { history.replaceState(null,'',next); } catch {}
+createLanguagePicker(lang, code => {
+  lang = code;
   displayPolicy();
   scrollTo({top:0,behavior:'instant'});
-};
+}, {clearHash:true});
 displayPolicy();
 document.querySelector('.tools').hidden = false;

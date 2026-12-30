@@ -1,6 +1,4 @@
 .privacy .bar{width:min(90%,1090px)}
-.privacy select{font:inherit;padding:7px 3px;color:var(--nav);background:var(--menu);border:none;cursor:pointer;border-radius:5px}
-.privacy select:focus-visible{outline:3px solid var(--focus)}
 [data-theme=light] .privacy .sun,[data-theme=dark] .privacy .moon{display:none}
 .privacy main{width:min(90%,760px)}
 .privacy article{padding:clamp(30px,5vw,60px) 0 48px;overflow-wrap:anywhere}
@@ -18,7 +16,7 @@
 @media(max-width:480px){
   .privacy .bar{width:94%}
   .privacy .bar .brand{font-size:1.12rem}
-  .privacy select{font-size:.86rem}
+  .privacy #langs{right:0}
   .policy-meta{font-size:.865rem}
   .privacy h1{font-size:clamp(1.48rem,7vw,2.1rem)}
   .policy-actions{flex-direction:column;align-items:stretch;text-align:center}

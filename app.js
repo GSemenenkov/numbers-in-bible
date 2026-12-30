@@ -79,8 +79,6 @@ new MutationObserver(()=>{
 function hideMenus() {
   $('#chapters').hidden = true;
   $('#chapter-picker').setAttribute('aria-expanded','false');
-  $('#langs').hidden = true;
-  $('#language').setAttribute('aria-expanded', 'false');
   $('#navigation').classList.remove('open');
   $('#hamburger').setAttribute('aria-expanded', 'false');
 }
@@ -94,12 +92,11 @@ $('#chapter-picker').onclick = () => {
 $('.film-control').addEventListener('focusout', e => {
   if (!e.currentTarget.contains(e.relatedTarget) && !$('#chapters').hidden) hideMenus();
 });
-$('#language').onclick = () => {
-  const show = $('#langs').hidden;
-  hideMenus();
-  $('#langs').hidden = !show;
-  $('#language').setAttribute('aria-expanded', String(show));
-};
+createLanguagePicker(lang,code=>{
+  if (lang!==code) track('language-'+code,locales[code]);
+  lang=code;
+  translate();
+},{beforeOpen:hideMenus});
 $('#hamburger').onclick = () => {
   const show = !$('#navigation').classList.contains('open');
   hideMenus();
@@ -110,7 +107,6 @@ $('#hamburger').onclick = () => {
 document.addEventListener('keydown', e => {
   if(e.key !== 'Escape' || dialog.open) return;
   if (!$('#chapters').hidden) $('#chapter-picker').focus({preventScroll:true});
-  if (!$('#langs').hidden) $('#language').focus();
   if ($('#navigation').classList.contains('open')) $('#hamburger').focus();
   hideMenus();
 });
@@ -127,21 +123,6 @@ document.addEventListener('click', e => {
     movie(Number(play.dataset.video));
   }
 });
-$('#langs').onclick = e => {
-  const btn = e.target.closest('[data-locale]');
-  if (!btn) return;
-  if (lang!==btn.dataset.locale) track('language-'+btn.dataset.locale,locales[btn.dataset.locale]);
-  lang = btn.dataset.locale;
-  try { localStorage.setItem('numbers-site-locale',lang); } catch {}
-  try {
-    const url = new URL(location.href);
-    url.searchParams.set('lang',lang);
-    history.replaceState(null,'',url);
-  } catch {}
-  hideMenus();
-  translate();
-  $('#language').focus({preventScroll:true});
-};
 function updateNavigation() {
   const links = $$('#navigation a');
   const end = window.scrollY + innerHeight >= document.documentElement.scrollHeight-4;
@@ -440,12 +421,10 @@ function translate() {
     el.textContent=tr(short || t);
     if (short) el.setAttribute('aria-label',tr(t));
   }
-  for(const [id,key] of Object.entries({language:'lang',hamburger:'menu',dismiss:'close',chapters:'chapters'}))
+  for(const [id,key] of Object.entries({hamburger:'menu',dismiss:'close',chapters:'chapters'}))
     $('#'+id).setAttribute('aria-label',tr(key));
   $('#chapter-picker').setAttribute('aria-label',tr('chapters'));
   $('#chapter-picker').title=tr('chapters');
-  put('#language span',lang.toUpperCase());
-  $('#langs').replaceChildren(...codes.map(k=>element('button',{lang:k,'data-locale':k,'aria-pressed':k===lang},locales[k])));
   listStories();
   for(const id of Object.keys(showcases))renderShowcase(id);
   $('#chapters').replaceChildren(element('small',{id:'film-language'},tr('captions')),

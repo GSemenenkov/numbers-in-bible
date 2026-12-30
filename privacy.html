@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="privacy.css">
   <script defer src="languages.js"></script>
+  <script defer src="language-picker.js"></script>
   <script defer src="content.js"></script>
   <script defer src="privacy.js"></script>
 </head>
@@ -23,7 +24,7 @@
           <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.6v2.2M12 20.2v2.2M1.6 12h2.2M20.2 12h2.2M4.65 4.65l1.55 1.55M17.8 17.8l1.55 1.55M4.65 19.35l1.55-1.55M17.8 6.2l1.55-1.55"/></svg>
           <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 14.2A9.25 9.25 0 0 1 9.8 3.1 9.2 9.2 0 1 0 20.9 14.2Z"/></svg>
         </button>
-        <select aria-label="Язык сайта"></select>
+        <div class="picker"></div>
       </div>
     </div>
     <noscript><div class="wrap"><a href="#ru">Русский</a> · <a href="#en">English</a> · <a href="#de">Deutsch</a> · <a href="#fr">Français</a> · <a href="#uk">Українська</a></div></noscript>
@@ -32,9 +33,9 @@
     <article lang="ru" id="ru">
       <h1>Политика конфиденциальности программы</h1>
       <div class="policy-meta"><span>Издатель · Григорий Семененков</span><span>Обновлено <time datetime="2026-12-30">30 декабря 2026 г.</time></span></div>
-      <p>Для чтения и поиска не нужны интернет и регистрация. Программа не собирает статистику и не передаёт автору ваши запросы, избранное или историю чтения.</p>
-      <p>Избранное, история и настройки хранятся в вашем профиле Windows без дополнительного шифрования. Чтобы убрать карточку из избранного, нажмите на звёздочку. В меню «Недавно просмотренные» можно очистить или отключить историю. Программа отдельно запоминает, где вы остановились.</p>
-      <p><a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> отправляет в Microsoft диагностические данные. Дополнительную диагностику можно отключить в настройках Windows. Встроенная служба <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> собирает и передаёт сведения в Microsoft для проверки безопасности.</p>
+      <p>Программа не собирает статистику и не передаёт данные автору.</p>
+      <p>Избранное, история, настройки и позиция чтения хранятся в профиле Windows без дополнительного шифрования. Историю можно очистить или отключить.</p>
+      <p><a href="https://learn.microsoft.com/ru-ru/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> отправляет в Microsoft диагностические данные. Дополнительную диагностику можно отключить в Windows. Встроенный <a href="https://www.microsoft.com/ru-ru/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> собирает и передаёт Microsoft данные для проверки безопасности.</p>
       <div class="policy-actions">
         <a class="btn primary" href="index.html?lang=ru#write-author">Написать автору</a>
         <a class="policy-home" href="index.html?lang=ru">← На главную</a>
@@ -43,9 +44,9 @@
     <article lang="en" id="en">
       <h1>App privacy policy</h1>
       <div class="policy-meta"><span>Publisher · Grigoriy Semenenkov</span><span>Updated <time datetime="2026-12-30">December 30, 2026</time></span></div>
-      <p>You can read and search offline without an account. The app collects no usage statistics and does not send your searches, favorites or reading history to the author.</p>
-      <p>The app stores your favorites, history and settings in your Windows profile without additional encryption. Select the star to remove a favorite. You can clear or turn off history under “Recently viewed”. The app saves your last reading position separately.</p>
-      <p><a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> sends diagnostic data to Microsoft. You can turn off optional diagnostics in Windows settings. The built-in <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> service collects information and sends it to Microsoft for security checks.</p>
+      <p>The app collects no usage statistics and sends no data to the author.</p>
+      <p>Your Windows profile stores favorites, history, settings and reading position without additional encryption. You can clear or disable history.</p>
+      <p><a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> sends diagnostic data to Microsoft. You can disable optional diagnostics in Windows. Built-in <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> collects and sends data to Microsoft for security checks.</p>
       <div class="policy-actions">
         <a class="btn primary" href="index.html?lang=en#write-author">Contact the author</a>
         <a class="policy-home" href="index.html?lang=en">← Home</a>
@@ -54,9 +55,9 @@
     <article lang="de" id="de">
       <h1>Datenschutzerklärung für die App</h1>
       <div class="policy-meta"><span>Herausgeber · Grigoriy Semenenkov</span><span>Stand <time datetime="2026-12-30">30. Dezember 2026</time></span></div>
-      <p>Lesen und Suchen sind offline und ohne Anmeldung möglich. Die App erfasst keine Nutzungsstatistiken und übermittelt dem Autor weder Suchanfragen noch Favoriten oder Leseverlauf.</p>
-      <p>Die App speichert Favoriten, Verlauf und Einstellungen ohne zusätzliche Verschlüsselung in Ihrem Windows-Profil. Mit einem Klick auf den Stern entfernen Sie einen Favoriten. Unter „Zuletzt angesehen“ können Sie den Verlauf löschen oder deaktivieren. Die App speichert Ihre letzte Leseposition separat.</p>
-      <p><a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> sendet Diagnosedaten an Microsoft. Die optionale Diagnose können Sie in den Windows-Einstellungen deaktivieren. Für Sicherheitsprüfungen erfasst der integrierte Dienst <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> Informationen und übermittelt sie an Microsoft.</p>
+      <p>Die App erhebt keine Nutzungsstatistiken und sendet dem Autor keine Daten.</p>
+      <p>Favoriten, Verlauf, Einstellungen und Leseposition werden ohne zusätzliche Verschlüsselung im Windows-Profil gespeichert. Sie können den Verlauf löschen oder deaktivieren.</p>
+      <p><a href="https://learn.microsoft.com/de-de/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> sendet Diagnosedaten an Microsoft. Die optionale Diagnose lässt sich in Windows deaktivieren. Der integrierte Dienst <a href="https://www.microsoft.com/de-de/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> erfasst Daten und sendet sie für Sicherheitsprüfungen an Microsoft.</p>
       <div class="policy-actions">
         <a class="btn primary" href="index.html?lang=de#write-author">Autor kontaktieren</a>
         <a class="policy-home" href="index.html?lang=de">← Zur Startseite</a>
@@ -65,9 +66,9 @@
     <article lang="fr" id="fr">
       <h1>Politique de confidentialité de l’application</h1>
       <div class="policy-meta"><span>Éditeur · Grigoriy Semenenkov</span><span>Mise à jour du <time datetime="2026-12-30">30 décembre 2026</time></span></div>
-      <p>Vous pouvez lire et faire des recherches hors ligne, sans compte. L’application ne recueille aucune statistique d’utilisation et ne transmet à l’auteur ni vos recherches, ni vos favoris, ni votre historique de lecture.</p>
-      <p>Vos favoris, votre historique et vos réglages restent dans votre profil Windows, sans chiffrement supplémentaire. Cliquez sur l’étoile pour retirer un favori. Dans « Consultés récemment », vous pouvez effacer ou désactiver l’historique. L’application mémorise séparément votre dernière position de lecture.</p>
-      <p><a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> transmet des données de diagnostic à Microsoft. Vous pouvez désactiver les diagnostics facultatifs dans les paramètres de Windows. Pour les contrôles de sécurité, le service intégré <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> recueille des informations et les transmet à Microsoft.</p>
+      <p>L’application ne collecte aucune statistique d’utilisation et ne transmet aucune donnée à l’auteur.</p>
+      <p>Vos favoris, votre historique, vos réglages et votre position de lecture sont enregistrés dans votre profil Windows sans chiffrement supplémentaire. Vous pouvez effacer ou désactiver l’historique.</p>
+      <p><a href="https://learn.microsoft.com/fr-fr/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> envoie des données de diagnostic à Microsoft. Vous pouvez désactiver les diagnostics facultatifs dans Windows. Le service intégré <a href="https://www.microsoft.com/fr-fr/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> collecte et transmet des données à Microsoft à des fins de sécurité.</p>
       <div class="policy-actions">
         <a class="btn primary" href="index.html?lang=fr#write-author">Écrire à l’auteur</a>
         <a class="policy-home" href="index.html?lang=fr">← Accueil</a>
@@ -76,9 +77,9 @@
     <article lang="uk" id="uk">
       <h1>Політика конфіденційності програми</h1>
       <div class="policy-meta"><span>Видавець · Григорій Семененков</span><span>Оновлено <time datetime="2026-12-30">30 грудня 2026 року</time></span></div>
-      <p>Для читання й пошуку не потрібні інтернет і реєстрація. Програма не збирає статистики й не передає автору ваші запити, вибране чи історію читання.</p>
-      <p>Вибране, історія й налаштування зберігаються у вашому профілі Windows без додаткового шифрування. Щоб вилучити картку з вибраного, натисніть зірочку. У меню «Нещодавно переглянуті» можна очистити або вимкнути історію. Програма окремо запам’ятовує, де ви зупинилися.</p>
-      <p><a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> надсилає діагностичні дані до Microsoft. Додаткову діагностику можна вимкнути в налаштуваннях Windows. Вбудована служба <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> збирає відомості й передає їх до Microsoft для перевірки безпеки.</p>
+      <p>Програма не збирає статистики й не передає даних автору.</p>
+      <p>Вибране, історія, налаштування й позиція читання зберігаються в профілі Windows без додаткового шифрування. Історію можна очистити або вимкнути.</p>
+      <p><a href="https://learn.microsoft.com/uk-ua/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2</a> надсилає діагностичні дані до Microsoft. Додаткову діагностику можна вимкнути у Windows. Вбудований <a href="https://www.microsoft.com/uk-ua/privacy/privacystatement" rel="noreferrer">Microsoft Defender SmartScreen</a> збирає й передає дані до Microsoft для перевірки безпеки.</p>
       <div class="policy-actions">
         <a class="btn primary" href="index.html?lang=uk#write-author">Написати автору</a>
         <a class="policy-home" href="index.html?lang=uk">← На головну</a>

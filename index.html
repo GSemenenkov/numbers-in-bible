@@ -11,6 +11,7 @@
   <script src="theme.js"></script>
   <link rel="stylesheet" href="style.css">
   <script defer src="languages.js"></script>
+  <script defer src="language-picker.js"></script>
   <script defer src="content.js"></script>
   <script defer src="screens.js"></script>
   <script defer src="app.js"></script>
@@ -52,10 +53,7 @@
       </nav>
       <div class="tools">
         <button id="theme" type="button"><svg aria-hidden="true"><use href="#sun"/></svg></button>
-        <div class="picker">
-          <button id="language" aria-controls="langs" aria-expanded="false"><span>RU</span><svg class="chevron"><use href="#down"/></svg></button>
-          <div id="langs" hidden></div>
-        </div>
+        <div class="picker"></div>
         <button id="hamburger" aria-expanded="false" aria-controls="navigation"><svg><use href="#menu"/></svg></button>
       </div>
     </div>
