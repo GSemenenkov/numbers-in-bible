@@ -57,7 +57,6 @@
           <button id="language" aria-controls="langs" aria-expanded="false"><svg><use href="#globe"/></svg><span>RU</span><svg class="chevron"><use href="#down"/></svg></button>
           <div id="langs" hidden></div>
         </div>
-        <a class="profile" href="https://github.com/GSemenenkov/" aria-label="GitHub"><svg><use href="#github"/></svg></a>
         <button id="hamburger" aria-expanded="false" aria-controls="navigation"><svg><use href="#menu"/></svg></button>
       </div>
     </div>
@@ -120,11 +119,17 @@
   <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/logo.svg" width="34" height="34" alt=""><span data-brand></span></a>
     <a class="platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="status"></span></a>
     <button class="link" data-licenses data-t="licenses"></button>
-    <div class="privacy-links">
-      <a data-t="appPrivacy" href="privacy.html"></a>
-      <a data-t="sitePrivacy" href="site-privacy.html"></a>
+    <div class="footer-end">
+      <div class="privacy-links">
+        <span data-t="privacyLabel"></span>
+        <span class="privacy-pair">
+          <a data-t="appPrivacy" data-short="privacyAppShort" href="privacy.html"></a>
+          <span data-t="privacyAnd"></span>
+          <a data-t="sitePrivacy" data-short="privacySiteShort" href="site-privacy.html"></a>
+        </span>
+      </div>
+      <a href="#top" data-t="head"></a>
     </div>
-    <a href="#top" data-t="head"></a>
   </div></footer>
   <template id="contact-template">
     <form id="contact-form" method="dialog" novalidate>

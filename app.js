@@ -435,7 +435,11 @@ function translate() {
   document.title=current().name;
   $('meta[name=description]').content=tr('summary');
   $$('[data-brand]').forEach(el=>{el.textContent=current().name;});
-  $$('[data-t]').forEach(el=>{el.textContent=tr(el.dataset.t);});
+  for (const el of $$('[data-t]')) {
+    const {t,short}=el.dataset;
+    el.textContent=tr(short || t);
+    if (short) el.setAttribute('aria-label',tr(t));
+  }
   for(const [id,key] of Object.entries({language:'lang',hamburger:'menu',dismiss:'close',chapters:'chapters'}))
     $('#'+id).setAttribute('aria-label',tr(key));
   $('#chapter-picker').setAttribute('aria-label',tr('chapters'));
