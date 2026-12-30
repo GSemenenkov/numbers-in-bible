@@ -8,14 +8,14 @@
   <meta name="description" content="Числа в Библии. Бесплатная программа для Windows с указателем чисел, иллюстрированным Атласом и Хронологией.">
   <link rel="icon" href="assets/logo.svg">
   <link id="panorama" rel="preload" as="image">
-  <script src="theme.js"></script>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="languages.js"></script>
-  <script defer src="language-picker.js"></script>
-  <script defer src="content.js"></script>
-  <script defer src="screens.js"></script>
-  <script defer src="app.js"></script>
-  <script defer src="contact.js"></script>
+  <script src="theme.js?v=801bbc9e3024"></script>
+  <link rel="stylesheet" href="style.css?v=4a807bb9281d">
+  <script defer src="languages.js?v=967af06b77d6"></script>
+  <script defer src="language-picker.js?v=1be1e0b3b976"></script>
+  <script defer src="content.js?v=866d3a333afa"></script>
+  <script defer src="screens.js?v=07e8c3ec6ccb"></script>
+  <script defer src="app.js?v=e6b6ce1b7ed9"></script>
+  <script defer src="contact.js?v=9e0b388ddb2f"></script>
 </head>
 <body id="top">
   <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -53,7 +53,10 @@
       </nav>
       <div class="tools">
         <button id="theme" type="button"><svg aria-hidden="true"><use href="#sun"/></svg></button>
-        <div class="picker"></div>
+        <div class="picker">
+          <button id="language" aria-controls="langs" aria-expanded="false"><span>RU</span><svg class="chevron"><use href="#down"/></svg></button>
+          <div id="langs" hidden></div>
+        </div>
         <button id="hamburger" aria-expanded="false" aria-controls="navigation"><svg><use href="#menu"/></svg></button>
       </div>
     </div>

@@ -35,10 +35,11 @@ function displayPolicy() {
   for (const article of document.querySelectorAll('article')) article.hidden = article.lang !== lang;
   updateTheme();
 }
-createLanguagePicker(lang, code => {
+displayPolicy();
+document.querySelector('.tools').hidden = false;
+const mountPicker = window.createLanguagePicker || window.createBasicLanguagePicker;
+mountPicker?.(lang, code => {
   lang = code;
   displayPolicy();
   scrollTo({top:0,behavior:'instant'});
 }, {clearHash:true});
-displayPolicy();
-document.querySelector('.tools').hidden = false;

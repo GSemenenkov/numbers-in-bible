@@ -1,5 +1,34 @@
 // Column order matches the five editions in the desktop project.
 const locales = { ru: 'Русский', en: 'English', de: 'Deutsch', fr: 'Français', uk: 'Українська' };
+
+// Keep language selection usable if the optional header script is unavailable.
+function createBasicLanguagePicker(initial, onChange, {clearHash=false}={}) {
+  const host=document.querySelector('.picker') || document.querySelector('.tools select');
+  if (!host) return;
+  const select=document.createElement('select');
+  for (const code of Object.keys(locales)) {
+    select.add(new Option(code.toUpperCase(),code));
+  }
+  function display(code) {
+    select.value=code;
+    select.setAttribute('aria-label',words.lang.split('|')[Object.keys(locales).indexOf(code)]);
+  }
+  display(initial);
+  select.onchange=()=>{
+    const code=select.value;
+    try { localStorage.setItem('numbers-site-locale',code); } catch {}
+    try {
+      const url=new URL(location.href);
+      if (clearHash) url.hash='';
+      url.searchParams.set('lang',code);
+      history.replaceState(null,'',url);
+    } catch {}
+    display(code);
+    onChange(code);
+  };
+  if (host.matches('select')) host.replaceWith(select);
+  else host.replaceChildren(select);
+}
 const words = {
   menu: 'Меню|Menu|Menü|Menu|Меню',
   lang: 'Язык сайта|Site language|Sprache der Website|Langue du site|Мова сайту',

@@ -92,11 +92,6 @@ $('#chapter-picker').onclick = () => {
 $('.film-control').addEventListener('focusout', e => {
   if (!e.currentTarget.contains(e.relatedTarget) && !$('#chapters').hidden) hideMenus();
 });
-createLanguagePicker(lang,code=>{
-  if (lang!==code) track('language-'+code,locales[code]);
-  lang=code;
-  translate();
-},{beforeOpen:hideMenus});
 $('#hamburger').onclick = () => {
   const show = !$('#navigation').classList.contains('open');
   hideMenus();
@@ -437,3 +432,11 @@ translate();
 const track=startAnalytics();
 if(['#windows','#editions'].includes(location.hash))$(location.hash).open=true;
 document.fonts.ready.then(updateNavigation);
+
+// A cached page may predate language-picker.js. Render the content first.
+const mountPicker=window.createLanguagePicker || window.createBasicLanguagePicker;
+mountPicker?.(lang,code=>{
+  if (lang!==code) track('language-'+code,locales[code]);
+  lang=code;
+  translate();
+},{beforeOpen:hideMenus});
