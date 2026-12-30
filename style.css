@@ -440,7 +440,7 @@ dialog.story-dialog.zoomed[open]{width:100vw;height:100dvh;max-width:none;max-he
   .lead .eyebrow::after{display:none}
   .actions{gap:8px}.actions .btn{padding-inline:11px;font-size:.855rem;gap:6px}
   .actions .btn svg{width:17px;height:17px}.stats svg{width:28px;height:28px}
-  .stats a{gap:8px}.brand{font-size:1.17rem}#language svg:first-child{display:none}
+  .stats a{gap:8px}.brand{font-size:1.17rem}
 }
 @media(max-width:490px){
   .actions{grid-template-columns:100%;max-width:335px}
