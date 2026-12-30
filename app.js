@@ -237,7 +237,7 @@ function listStories() {
     element('button',{class:'story','data-id':i,'data-story':story.id,'aria-haspopup':'dialog'},
       element('img',{loading:'lazy',src:'assets/atlas/'+story.id+'.webp',alt:''}),
       element('span',{class:'story-category'},story.theme,element('small',{},story.testament)),
-      element('strong',{},story.title,icon('plus')),element('span',{},story.question))));
+      element('strong',{},story.title),element('span',{},story.question))));
   $('.expand').setAttribute('aria-expanded',String(expanded));
   put('.expand span',tr(expanded?'fewer':'all'));
 }

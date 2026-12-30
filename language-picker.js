@@ -20,7 +20,9 @@ function createLanguagePicker(initial, onChange, {beforeOpen, clearHash=false}={
     button.setAttribute('aria-label',words.lang.split('|')[codes.indexOf(code)] + ', ' + locales[code]);
     for (const item of list.children) item.setAttribute('aria-pressed',String(item.lang===code));
   }
-  for (const code of codes) {
+  // Older cached versions of languages.js only define the translation order.
+  const menuOrder=typeof languageMenuOrder==='undefined'?codes:languageMenuOrder;
+  for (const code of menuOrder) {
     const item=document.createElement('button');
     item.type='button';
     item.lang=code;

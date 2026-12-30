@@ -1,12 +1,13 @@
 // Column order matches the five editions in the desktop project.
 const locales = { ru: 'Русский', en: 'English', de: 'Deutsch', fr: 'Français', uk: 'Українська' };
+const languageMenuOrder = ['en','de','fr','ru','uk'];
 
 // Keep language selection usable if the optional header script is unavailable.
 function createBasicLanguagePicker(initial, onChange, {clearHash=false}={}) {
   const host=document.querySelector('.picker') || document.querySelector('.tools select');
   if (!host) return;
   const select=document.createElement('select');
-  for (const code of Object.keys(locales)) {
+  for (const code of languageMenuOrder) {
     select.add(new Option(code.toUpperCase(),code));
   }
   function display(code) {

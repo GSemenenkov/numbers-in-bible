@@ -9,12 +9,12 @@
   <link rel="icon" href="assets/logo.svg">
   <link id="panorama" rel="preload" as="image">
   <script src="theme.js?v=801bbc9e3024"></script>
-  <link rel="stylesheet" href="style.css?v=4a807bb9281d">
-  <script defer src="languages.js?v=967af06b77d6"></script>
-  <script defer src="language-picker.js?v=1be1e0b3b976"></script>
+  <link rel="stylesheet" href="style.css?v=834d62d5be62">
+  <script defer src="languages.js?v=cd3ad4ac733e"></script>
+  <script defer src="language-picker.js?v=9b8f3a30e585"></script>
   <script defer src="content.js?v=866d3a333afa"></script>
   <script defer src="screens.js?v=07e8c3ec6ccb"></script>
-  <script defer src="app.js?v=e6b6ce1b7ed9"></script>
+  <script defer src="app.js?v=3fb528a5ff1f"></script>
   <script defer src="contact.js?v=9e0b388ddb2f"></script>
 </head>
 <body id="top">
@@ -37,7 +37,6 @@
     <symbol id="atlasIcon" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="m10 22 4-8 8-4-4 8ZM16 1v5m0 20v5M1 16h5m20 0h5"/></symbol>
     <symbol id="languages" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M4 11q12 3 24 0M4 21q12-3 24 0"/></symbol>
     <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M12 18v3M7 21h10"/></symbol>
-    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
     <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.15c-3.25.7-3.93-1.37-3.93-1.37-.53-1.36-1.3-1.71-1.3-1.71-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.77 0-1.27.46-2.32 1.2-3.13-.12-.29-.52-1.48.12-3.09 0 0 .98-.3 3.2 1.19a11.1 11.1 0 0 1 5.84 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.61.24 2.8.12 3.09.75.81 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.34 5.75.42.36.79 1.08.79 2.17v3.17c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
   </svg>
   <header>
@@ -116,10 +115,10 @@
       </div>
     </div></section>
   </main>
-  <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/logo.svg" width="34" height="34" alt=""><span data-brand></span></a>
-    <a class="platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="status"></span></a>
-    <button class="link" data-licenses data-t="licenses"></button>
-    <div class="footer-end">
+  <footer><div class="wrap">
+    <div class="footer-links">
+      <a class="platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="status"></span></a>
+      <button class="link" data-licenses data-t="licenses"></button>
       <div class="privacy-links">
         <span data-t="privacyLabel"></span>
         <span class="privacy-pair">
@@ -128,8 +127,11 @@
           <a data-t="sitePrivacy" data-short="privacySiteShort" href="site-privacy.html"></a>
         </span>
       </div>
-      <a href="#top" data-t="head"></a>
     </div>
+    <a class="back-top" href="#top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+      <span data-t="head"></span>
+    </a>
   </div></footer>
   <template id="contact-template">
     <form id="contact-form" method="dialog" novalidate>
