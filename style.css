@@ -82,6 +82,7 @@ nav a[aria-current]::after{content:"";position:absolute;bottom:3px;left:0;right:
 .lead .eyebrow::after{transform:rotate(180deg);content:"";width:61px;height:9px;background:linear-gradient(90deg,transparent,var(--gold)) left center / calc(100% - 6px) 1px no-repeat,linear-gradient(45deg,transparent 24%,var(--gold) 25% 75%,transparent 76%) right center/7px 7px no-repeat;clip-path:polygon(0 0,calc(100% - 5px) 0,100% 50%,calc(100% - 5px) 100%,0 100%);opacity:.9}
 .platform{gap:11px}
 .platform svg{width:18px;height:18px}
+[data-store]:hover span,#windows [data-store]{text-decoration:underline;text-underline-offset:3px}
 h1,h2,h3{font-family:var(--book);text-wrap:balance}
 h1{font-size:min(6.4vw,6.25rem);font-weight:700;letter-spacing:-.035em;line-height:1.06;margin:21px 0 21px;color:var(--hero-heading);text-shadow:0 2px 26px #010c2460}
 :lang(de) h1{font-size:min(5.85vw,5.7rem)}
@@ -383,7 +384,7 @@ dialog.story-dialog.zoomed[open]{width:100vw;height:100dvh;max-width:none;max-he
 [data-theme=light] .story:hover{background:#fff9ed;border-color:#b57b34;box-shadow:var(--elevation)}
 [data-theme=light] #langs{box-shadow:0 10px 32px #3a220e24}
 @media(min-width:951px) and (max-width:1270px){
-  .bar{width:92%}nav{gap:15px}nav a{font-size:.9rem}.bar .brand{font-size:1.42rem}
+  .bar,footer .wrap{width:92%}nav{gap:15px}nav a{font-size:.9rem}.bar .brand{font-size:1.42rem}
 }
 @media(max-width:1150px){
   .wrap{width:90%}.brand{font-size:1.42rem}.brand img{width:36px;height:36px}

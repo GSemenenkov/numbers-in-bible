@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const codes = Object.keys(locales);
+const storeLocales = {ru:'ru-RU',en:'en-US',de:'de-DE',fr:'fr-FR',uk:'uk-UA'};
 let lang = new URLSearchParams(location.search).get('lang');
 if (!codes.includes(lang)) {
   try { lang = localStorage.getItem('numbers-site-locale'); } catch {}
@@ -406,6 +407,7 @@ function renderShowcase(id) {
 
 function translate() {
   document.documentElement.lang=lang;
+  for (const link of $$('a[data-store]')) link.search='?hl='+storeLocales[lang];
   themeLabel();
   updatePrivacyLinks();
   document.title=current().name;

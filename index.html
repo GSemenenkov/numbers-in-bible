@@ -9,12 +9,12 @@
   <link rel="icon" href="assets/logo.svg">
   <link id="panorama" rel="preload" as="image">
   <script src="theme.js?v=801bbc9e3024"></script>
-  <link rel="stylesheet" href="style.css?v=834d62d5be62">
-  <script defer src="languages.js?v=cd3ad4ac733e"></script>
+  <link rel="stylesheet" href="style.css?v=35e335652add">
+  <script defer src="languages.js?v=6cb2584919c4"></script>
   <script defer src="language-picker.js?v=9b8f3a30e585"></script>
   <script defer src="content.js?v=866d3a333afa"></script>
   <script defer src="screens.js?v=07e8c3ec6ccb"></script>
-  <script defer src="app.js?v=3fb528a5ff1f"></script>
+  <script defer src="app.js?v=b60478507f74"></script>
   <script defer src="contact.js?v=9e0b388ddb2f"></script>
 </head>
 <body id="top">
@@ -65,7 +65,7 @@
       <div class="vista" aria-hidden="true"></div>
       <div class="wrap">
         <div class="lead">
-          <a class="eyebrow platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="intro"></span></a>
+          <a class="eyebrow platform" data-store href="https://apps.microsoft.com/detail/9PLN25MMMHK1" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#win-icon"/></svg><span data-t="intro"></span></a>
           <h1 data-brand>Числа в Библии</h1>
           <p data-t="summary"></p>
           <div class="actions">
@@ -102,7 +102,10 @@
         <details><summary data-t="method"></summary><p data-t="methodology"></p></details>
         <details id="editions"><summary data-t="texts"></summary><p data-t="sources"></p><ul id="translations"></ul><button class="link" data-licenses data-t="licenses"></button></details>
         <details><summary data-t="offline"></summary><p data-t="privacy"></p><a class="link" data-t="appPrivacy" href="privacy.html"></a></details>
-        <details id="windows"><summary data-t="download"></summary><p data-t="release"></p></details>
+        <details id="windows">
+          <summary data-t="download"></summary>
+          <p><span data-t="release"></span> <a class="link" data-store data-t="status" href="https://apps.microsoft.com/detail/9PLN25MMMHK1" target="_blank" rel="noopener noreferrer"></a></p>
+        </details>
       </div>
     </section>
     <section id="about" class="shade"><div class="wrap">
@@ -117,7 +120,7 @@
   </main>
   <footer><div class="wrap">
     <div class="footer-links">
-      <a class="platform" href="#windows"><svg><use href="#win-icon"/></svg><span data-t="status"></span></a>
+      <a class="platform" data-store href="https://apps.microsoft.com/detail/9PLN25MMMHK1" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#win-icon"/></svg><span data-t="status"></span></a>
       <button class="link" data-licenses data-t="licenses"></button>
       <div class="privacy-links">
         <span data-t="privacyLabel"></span>
